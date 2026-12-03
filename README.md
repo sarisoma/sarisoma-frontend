@@ -40,9 +40,10 @@ build.
 
 ## Notes
 
-- **Fonts** are currently loaded from Google Fonts. For privacy and performance
-  they should be self-hosted, the way `stakecore-frontend` does it
-  (`public/fonts/` + a `fonts.css`). Geist, Geist Mono, and Major Mono Display
-  (the last is Stakecore's wordmark face).
+- **Fonts** are self-hosted from `public/fonts/` (latin subset), declared in
+  `src/fonts.css` and preloaded in `index.html` — no third-party font requests.
+  Geist and Geist Mono are variable woff2 (one file each, weights 100–900);
+  Major Mono Display is single-weight and is Stakecore's wordmark face. To
+  refresh them, re-pull the latin woff2 from Google Fonts' css2 endpoint.
 - The Stakecore mark is extracted from their 64px favicon. If it ever needs to
   render larger, replace `public/stakecore-mark.png` with a vector.
