@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarisoma</title>
+  <meta name="description" content="Sarisoma builds infrastructure, software, and AI systems for teams that can't afford them to fail." />
+
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/icon-180.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sarisoma" />
+  <meta property="og:description" content="Infrastructure, software, and AI systems for teams that can't afford them to fail." />
+  <meta property="og:image" content="/icon-512.png" />
+  <meta name="theme-color" content="#0C0F16" />
+
+  <!-- TODO: self-host these for privacy/perf, as stakecore-frontend does (see its public/fonts + fonts.css). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Major+Mono+Display&display=swap" rel="stylesheet" />
+
+  <script type="module" src="/src/main.ts"></script>
+</head>
+<body>
+  <!-- Brand mark, defined once and referenced via <use>. Monochrome by design. -->
+  <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+    <symbol id="cube" viewBox="0 0 120 120">
+      <polygon points="60,60 100,60 80,25" fill="#C4CAD4" />
+      <polygon points="60,60 80,25 40,25" fill="#D4D9E1" />
+      <polygon points="60,60 40,25 20,60" fill="#868D9A" />
+      <polygon points="60,60 20,60 40,95" fill="#767D8A" />
+      <polygon points="60,60 40,95 80,95" fill="#4C5461" />
+      <polygon points="60,60 80,95 100,60" fill="#3E4552" />
+      <polygon points="60,60 78,60 69,44.25 51,44.25" fill="#F0F2F6" />
+      <polygon points="60,60 51,44.25 42,60 51,75.75" fill="#9AA1AD" />
+      <polygon points="60,60 51,75.75 69,75.75 78,60" fill="#5A616D" />
+    </symbol>
+  </svg>
+
+  <!-- Full-height intro -->
+  <section class="hero">
+    <div class="wrap">
+      <nav>
+        <a class="lockup" href="/" aria-label="Sarisoma home">
+          <svg class="mark mark--nav" aria-hidden="true"><use href="#cube" /></svg>
+          <span class="wm">SARISOMA</span>
+        </a>
+        <span class="navtag">Technology &amp; infrastructure</span>
+      </nav>
+
+      <main>
+        <svg class="mark mark--hero" aria-hidden="true"><use href="#cube" /></svg>
+        <h1>Technology that holds.</h1>
+        <p class="sub">Sarisoma builds infrastructure, software, and AI systems for teams that can't afford them to fail.</p>
+        <a class="cta" href="mailto:nejc@sarisoma.com">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
+      </main>
+
+      <div class="scrollcue">
+        <a href="#protocols">Protocols we power
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Protocols -->
+  <section class="protocols" id="protocols">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Protocols we power</span>
+        <h2>Production networks, run end to end.</h2>
+        <p>The infrastructure, software and tooling behind live protocols. Built, operated and watched by Sarisoma.</p>
+      </div>
+      <div class="cards">
+        <a class="card" href="https://stakecore.org" target="_blank" rel="noopener">
+          <div class="card-top">
+            <span class="lock">
+              <span class="sym" aria-hidden="true"></span>
+              <span class="pwm">stakecore</span>
+            </span>
+            <svg class="corner" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7" /><polyline points="7 7 17 7 17 17" /></svg>
+          </div>
+          <p class="desc">Validator nodes, and other protocol signing services.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <span>SARISOMA D.O.O.</span>
+      <svg class="mark mark--foot" aria-hidden="true"><use href="#cube" /></svg>
+    </div>
+  </footer>
+</body>
+</html>

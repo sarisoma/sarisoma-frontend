@@ -1,0 +1,27 @@
+{
+  "name": "sarisoma-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "packageManager": "pnpm@10.34.1",
+  "homepage": "sarisoma.com",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "biome lint .",
+    "lint:fix": "biome lint --write .",
+    "typecheck": "tsc --noEmit",
+    "build-all": "vite build"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.9",
+    "typescript": "^5.7.2",
+    "vite": "^7.3.7"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

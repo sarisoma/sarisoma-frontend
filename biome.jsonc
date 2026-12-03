@@ -1,0 +1,20 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.5.9/schema.json",
+
+  // Must stay `.jsonc`: Biome parses `biome.json` as strict JSON and would
+  // silently fall back to defaults on a comment.
+  "files": {
+    "includes": ["**", "!dist", "!node_modules", "!public"]
+  },
+
+  "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
+
+  // Lint only; Prettier/editor handles formatting.
+  "formatter": { "enabled": false },
+  "assist": { "enabled": false },
+
+  "linter": {
+    "enabled": true,
+    "rules": { "recommended": true }
+  }
+}

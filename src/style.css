@@ -1,0 +1,220 @@
+/* Sarisoma landing page. Dark, sharp-edged, Geist. */
+
+:root {
+  --bg: #0C0F16;
+  --fg: #ECEEF2;
+  --muted: #8A93A8;
+  --line: rgba(255, 255, 255, 0.10);
+  --card-bg: #11141C;
+  --card-line: rgba(255, 255, 255, 0.09);
+  --btn-border: rgba(236, 238, 242, 0.30);
+  --btn-fg: #ECEEF2;
+  --btn-hover-bg: #ECEEF2;
+  --btn-hover-fg: #0C0F16;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+@media (max-width: 620px) {
+  .wrap { padding: 0 22px; }
+}
+
+/* Brand mark */
+.mark { display: block; color: inherit; }
+.mark--nav { width: 28px; height: 28px; }
+.mark--hero { width: 92px; height: 92px; }
+.mark--foot { width: 18px; height: 18px; }
+
+@media (max-width: 620px) {
+  .mark--hero { width: 74px; height: 74px; }
+}
+
+/* ---- full-height intro ---- */
+.hero { min-height: 100svh; display: flex; }
+.hero .wrap {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+  padding-top: 28px;
+  padding-bottom: 24px;
+}
+
+nav { display: flex; align-items: center; justify-content: space-between; }
+.lockup { display: flex; align-items: center; gap: 13px; text-decoration: none; color: inherit; }
+.lockup .wm { font-weight: 600; font-size: 16px; letter-spacing: 0.30em; padding-left: 0.30em; }
+.navtag {
+  font-family: 'Geist Mono', ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+@media (max-width: 620px) {
+  .navtag { display: none; }
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 0;
+}
+
+h1 {
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.02;
+  font-size: clamp(38px, 7vw, 76px);
+  max-width: 16ch;
+}
+
+.sub {
+  color: var(--muted);
+  font-size: clamp(16px, 2.1vw, 20px);
+  line-height: 1.55;
+  max-width: 56ch;
+  font-weight: 400;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--btn-fg);
+  text-decoration: none;
+  background: transparent;
+  border: 1px solid var(--btn-border);
+  padding: 14px 24px;
+  transition: background 0.18s, color 0.18s, border-color 0.18s;
+}
+
+.cta:hover {
+  background: var(--btn-hover-bg);
+  color: var(--btn-hover-fg);
+  border-color: var(--btn-hover-bg);
+}
+
+.cta .arrow { transition: transform 0.18s; }
+.cta:hover .arrow { transform: translateX(3px); }
+
+.scrollcue { display: flex; justify-content: center; padding-bottom: 4px; }
+.scrollcue a {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  text-decoration: none;
+  font-family: 'Geist Mono', ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.scrollcue .chev { width: 20px; height: 20px; animation: bob 1.8s ease-in-out infinite; }
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(5px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .scrollcue .chev { animation: none; }
+}
+
+/* ---- protocols ---- */
+.protocols { padding: 92px 0 104px; border-top: 1px solid var(--line); }
+.sec-head { max-width: 620px; margin: 0 auto 42px; text-align: center; }
+.sec-head .eyebrow {
+  font-family: 'Geist Mono', ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  display: block;
+  margin-bottom: 14px;
+}
+.sec-head h2 { font-size: clamp(26px, 4vw, 40px); font-weight: 600; letter-spacing: -0.02em; }
+.sec-head p { color: var(--muted); margin-top: 13px; font-size: 16.5px; line-height: 1.55; }
+
+.cards { display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; }
+.card {
+  width: 370px;
+  min-height: 152px;
+  border: 1px solid var(--card-line);
+  background: var(--card-bg);
+  padding: 24px 24px 22px;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.18s, background 0.18s;
+}
+.card:hover { border-color: var(--btn-border); }
+.card-top { display: flex; align-items: center; justify-content: space-between; }
+.card .lock { display: flex; align-items: center; gap: 11px; min-width: 0; }
+.card .sym {
+  width: 23px;
+  height: 23px;
+  flex: none;
+  background-color: var(--fg);
+  -webkit-mask: url(/stakecore-mark.png) center / contain no-repeat;
+  mask: url(/stakecore-mark.png) center / contain no-repeat;
+}
+.card .pwm {
+  font-family: 'Major Mono Display', ui-monospace, monospace;
+  font-size: 23px;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+  line-height: 1;
+  white-space: nowrap;
+}
+.card .corner { width: 17px; height: 17px; color: var(--muted); transition: transform 0.18s, color 0.18s; }
+.card:hover .corner { color: var(--fg); transform: translate(2px, -2px); }
+.card .desc { color: var(--muted); font-size: 14.5px; line-height: 1.6; margin-top: 14px; }
+
+/* ---- footer ---- */
+footer { border-top: 1px solid var(--line); }
+footer .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 22px;
+  padding-bottom: 26px;
+  font-family: 'Geist Mono', ui-monospace, monospace;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}

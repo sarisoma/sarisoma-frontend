@@ -1,0 +1,33 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+node_modules
+
+# pnpm: project-local content-addressable store (created when the global
+# store sits on a different filesystem). The lockfile stays tracked.
+.pnpm-store/
+
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.sw?
+
+*:Zone.Identifier
+
+*.env
+.claude/settings.local.json
+
+# Harness-created git worktrees (EnterWorktree).
+.claude/worktrees/
+
+# Superpowers scratch: working state for a run, not a record of it.
+/.superpowers/
